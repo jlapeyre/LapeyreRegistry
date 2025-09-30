@@ -1,0 +1,3 @@
+name = "InverseGammaFunction"
+uuid = "237cb521-0d0c-4a64-8c0f-1bc544af8cb3"
+repo = "git@github.com:jlapeyre/InverseGammaFunction.jl.git"

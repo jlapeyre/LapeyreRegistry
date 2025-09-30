@@ -5,6 +5,7 @@ description = "Registry for some packages not in the General Registry"
 
 [packages]
 08411ca2-877e-473c-bca1-3021299c4a4d = { name = "Rotate", path = "R/Rotate" }
+237cb521-0d0c-4a64-8c0f-1bc544af8cb3 = { name = "InverseGammaFunction", path = "I/InverseGammaFunction" }
 69a6172a-6e93-4cbc-8d73-93c06968df79 = { name = "GraphsExt", path = "G/GraphsExt" }
 6dbe6948-1a74-428b-a0c7-b6033448b207 = { name = "StackEnvs", path = "S/StackEnvs" }
 6f66f461-bf35-48e1-be20-3c513c87d4ba = { name = "Recamans", path = "R/Recamans" }
